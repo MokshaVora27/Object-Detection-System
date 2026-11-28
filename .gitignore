@@ -1,0 +1,33 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+**/.venv/
+**/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Model weights
+*.pt
+# All virtual environments
+.venv*/
+**/.venv*/
+.venv_repaired/
+**/.venv_repaired/
+
+# Cache folders
+**/__pycache__/
+# Local backup folders
+outputs/backup_*/
